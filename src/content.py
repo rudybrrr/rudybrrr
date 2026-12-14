@@ -126,6 +126,12 @@ TASKS = [
           GH + 'rudybrrr/staged', case=False),
         t('spec-ingest-verify', '', 'Python, 2026', 'Specification ingestion and verification.',
           GH + 'rudybrrr/spec-ingest-verify', case=False),
+        t('tiny-transformer-causal-attention', '', 'PyTorch, 2026',
+          'A character-level transformer built, tested and taken apart, with a pre-registered feed-forward experiment.',
+          GH + 'rudybrrr/tiny-transformer-causal-attention', case=False),
+        t('loan-desk-llm-assistant', '', 'OpenAI API, 2026',
+          'A prompt-based loan desk assistant with a frozen, pre-registered evaluation of three prompts.',
+          GH + 'rudybrrr/loan-desk-llm-assistant', case=False),
     ]),
 ]
 

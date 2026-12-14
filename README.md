@@ -93,13 +93,15 @@ Every project, grouped. Names open the case study; *code* opens the repo.
 </details>
 
 <details>
-<summary><b>Still training</b> &nbsp;3 &nbsp;<i>Newer repos, not written up yet.</i></summary>
+<summary><b>Still training</b> &nbsp;5 &nbsp;<i>Newer repos, not written up yet.</i></summary>
 
 | Task | What it does |
 |---|---|
 | [**restock-ai**](https://github.com/rudybrrr/restock-ai) | Adaptive restaurant inventory and procurement agent.<br><sub>Python, 2026</sub> |
 | [**staged**](https://github.com/rudybrrr/staged) | Local-first, cost-aware workbench for auditing AI-generated code changes before commit.<br><sub>TypeScript, 2026</sub> |
 | [**spec-ingest-verify**](https://github.com/rudybrrr/spec-ingest-verify) | Specification ingestion and verification.<br><sub>Python, 2026</sub> |
+| [**tiny-transformer-causal-attention**](https://github.com/rudybrrr/tiny-transformer-causal-attention) | A character-level transformer built, tested and taken apart, with a pre-registered feed-forward experiment.<br><sub>PyTorch, 2026</sub> |
+| [**loan-desk-llm-assistant**](https://github.com/rudybrrr/loan-desk-llm-assistant) | A prompt-based loan desk assistant with a frozen, pre-registered evaluation of three prompts.<br><sub>OpenAI API, 2026</sub> |
 
 </details>
 

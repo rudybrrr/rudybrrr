@@ -4,21 +4,22 @@ content (app/_data in portfolio-site); keep them in step. Edit here, then run bu
 URL = 'https://www.rudhresh.com'
 CASE = URL + '/work/'
 GH = 'https://github.com/'
-EMAIL = 'rudy.rudhresh@gmail.com'
+EMAIL = 'rudy@rudhresh.com'
 LINKEDIN = 'https://www.linkedin.com/in/rudhresh-r/'
 TELEGRAM = 'https://t.me/rudybrrr'
 
-# The hero: the name as a tokenizer would split it, then one line streamed out.
-NAME_TOKENS = [('Rud', 49), ('hresh', 17010), (' R', 431), ('.', 13)]
-PROMPT = 'who are you, in one line?'
-ANSWER = ('I build full-stack AI products, from the model to the interface, '
-          'for teams where being wrong is expensive.')
-META = ['Head of Software Engineering @ BuilderLab', 'Applied AI & Analytics @ SP']
+NAME = 'Rudhresh R.'
+ROLE = 'Full-Stack AI Engineer'
+
+# The site's intro statement, asked and answered. **Lit** phrases carry it; the closes swap.
+PROMPT = 'Who are you, in one line?'
+ANSWER = 'I build **full-stack AI products** for teams where **being wrong is expensive,** from **model → interface,** that'
+CLOSES = ['feel inevitable.', 'stay reliable.']
 
 DETAILS = [
     ('Developed by', 'Agne Rudhresh Ravichandran (goes by Rudy), Singapore'),
     ('Model type', 'Full-stack AI engineer: model, system, interface'),
-    ('Current checkpoint', f'Head of Software Engineering at [BuilderLab]({CASE}builderlab), Jul 2026 to now'),
+    ('Current checkpoint', f'Head of Software Engineering at [BuilderLab]({CASE}builderlab), leading a team of 9'),
     ('Base model', 'Applied AI & Analytics, Singapore Polytechnic (SP Scholar)'),
     ('Languages', 'Python, TypeScript, English'),
     ('License', 'Open to internships in full-stack AI'),
@@ -30,18 +31,19 @@ TRAINING_DATA = [
     'SP AI Club: Head of Operations, 6+ workshops of 30 to 60 students',
     'SP Outstanding Talent (SPOT): Leadership Development Coordinator, ExCo',
     'Singapore Youth AI: INSPIRE Coordinator, sessions of 110+ students',
-    'Five hackathons in 2026, and counting',
+    'Six hackathons in 2026, and counting',
 ]
 
-# Checkpoints on the (illustrative) loss curve: (year, month, label, label row).
-# Rows 0 and 1 sit in a lane under the curve; -1 goes above it.
+# Checkpoints on the (illustrative) loss curve: (year, month, label, lane under the ridge).
 CHECKPOINTS = [
-    (2025, 6, 'joins the SP AI Club committee', 0),
+    (2025, 6, 'Joins the SP AI Club committee', 0),
     (2025, 10, 'F1 Singapore GP: keeps the gates scanning', 0),
-    (2026, 2, 'starts Stride; Head of Ops, SPAI', 0),
-    (2026, 6, '5-day game jam: spike, then 1st', -1),
-    (2026, 7, 'Head of Software Engineering, BuilderLab', 1),
+    (2026, 2, 'Starts Stride; Head of Ops, SP AI Club', 0),
+    (2026, 6, '5-day game jam: spike, then 1st', 2),
+    (2026, 7, 'Joins BuilderLab', 0),
+    (2026, 10, 'Head of Software Engineering, BuilderLab', 1),
 ]
+NOW = (2026, 12)
 
 EVALUATION = [
     ('cGPA, Applied AI & Analytics', '**4.0**', 'SP Scholar, six distinctions'),
@@ -52,9 +54,9 @@ EVALUATION = [
 ]
 
 DEPLOYMENTS = [
-    ('BuilderLab', CASE + 'builderlab', 'Head of Software Engineering, Jul 2026 to now',
+    ('BuilderLab', CASE + 'builderlab', 'Head of Software Engineering; joined on contract in Jul 2026',
      'Backend, architecture and security in a live codebase, where the paths that move money have to be right.'),
-    ('BookMyShow Southeast Asia', CASE + 'bookmyshow', 'Access control, F1 Singapore GP 2025',
+    ('BookMyShow Southeast Asia', CASE + 'bookmyshow', 'Access control, F1 Singapore GP 2025 and 2026',
      'Kept entry running at the Formula 1 Singapore Grand Prix, one networked scanner at a time.'),
 ]
 
@@ -66,6 +68,9 @@ def t(name, slug, setting, claim, repo=None, case=True):
 
 TASKS = [
     ('Hackathons', 'Built against the clock, judged on stage.', True, [
+        t('ReStock', 'restock', 'NUS-ISS Show Me Your Agents, 2026',
+          'Keeps a restaurant’s purchasing plan valid as sales, stock and suppliers change. The model chooses what to check, never a number.',
+          GH + 'rudybrrr/restock-ai'),
         t('ReRoute', 'reroute', 'PSA Code Sprint 2.0, 2026',
           'Recovers a transshipment plan after a late vessel, without letting the model pick the container.',
           GH + 'rudybrrr/psa-cs-ministryofmeat'),
@@ -91,6 +96,12 @@ TASKS = [
           GH + 'rudybrrr/cosmic-quest'),
     ]),
     ('Machine learning', 'Controlled experiments before claims.', False, [
+        t('Tiny Transformer', 'tiny-transformer-causal-attention', 'PyTorch, 2026',
+          'A tiny character-level transformer, built, proven causal, broken on purpose and put through a pre-registered experiment.',
+          GH + 'rudybrrr/tiny-transformer-causal-attention'),
+        t('Loan Desk Assistant', 'loan-desk-llm-assistant', 'OpenAI API, 2026',
+          'An LLM assistant for an equipment loan desk, and three prompts judged by rules frozen before any of them ran.',
+          GH + 'rudybrrr/loan-desk-llm-assistant'),
         t('GAN vs VAE', 'gan-vs-vae', 'CIFAR-10, two-person, 2026',
           'Two generative models judged by one protocol that was locked before either could win.',
           GH + 'rudybrrr/cifar10-gan-vs-vae'),
@@ -119,28 +130,25 @@ TASKS = [
           GH + 'rudybrrr/career-and-labour-market-analysis'),
     ]),
     ('Still training', 'Newer repos, not written up yet.', False, [
-        t('restock-ai', '', 'Python, 2026', 'Adaptive restaurant inventory and procurement agent.',
-          GH + 'rudybrrr/restock-ai', case=False),
         t('staged', '', 'TypeScript, 2026',
           'Local-first, cost-aware workbench for auditing AI-generated code changes before commit.',
           GH + 'rudybrrr/staged', case=False),
-        t('spec-ingest-verify', '', 'Python, 2026', 'Specification ingestion and verification.',
-          GH + 'rudybrrr/spec-ingest-verify', case=False),
-        t('tiny-transformer-causal-attention', '', 'PyTorch, 2026',
-          'A character-level transformer built, tested and taken apart, with a pre-registered feed-forward experiment.',
-          GH + 'rudybrrr/tiny-transformer-causal-attention', case=False),
-        t('loan-desk-llm-assistant', '', 'OpenAI API, 2026',
-          'A prompt-based loan desk assistant with a frozen, pre-registered evaluation of three prompts.',
-          GH + 'rudybrrr/loan-desk-llm-assistant', case=False),
     ]),
 ]
 
-# The toolbox as a hand-placed 2D "embedding": cluster -> (centre x, y in 0..1, tools).
-EMBEDDING = {
-    'modelling': (0.2, 0.3, ['Python', 'TensorFlow', 'Keras', 'Plotly', 'Dash', 'OR-Tools']),
-    'systems': (0.72, 0.26, ['FastAPI', 'Pydantic', 'SQLModel', 'asyncio', 'WebSockets', 'Express', 'MySQL']),
-    'product': (0.7, 0.76, ['Next.js', 'React', 'TypeScript', 'Supabase', 'Clerk', 'Vitest']),
-    'LLMs': (0.22, 0.76, ['OpenAI', 'Claude', 'Groq Whisper', 'Daytona']),
+# The three the site leads with (showcase in portfolio-site's projects.js): name, case, label, line, picture.
+SHOWCASE = [
+    ('GAN vs VAE', 'gan-vs-vae', 'Machine Learning', 'Two generative models, one controlled protocol.'),
+    ('ReStock', 'restock', 'Full-Stack AI', 'Restaurant purchasing where the model chooses what to check, never a number.'),
+    ('ReRoute', 'reroute', 'AI Systems', 'Delay recovery where the solver decides, not the model.'),
+]
+
+TOOLBOX_LEAD = ['Models become systems.', 'Systems disappear in use.']
+TOOLBOX = {
+    'Model': ['Python', 'TensorFlow', 'Keras', 'Plotly', 'Dash', 'OR-Tools'],
+    'System': ['FastAPI', 'Pydantic', 'SQLModel', 'asyncio', 'WebSockets', 'Express', 'MySQL'],
+    'Product': ['Next.js', 'React', 'TypeScript', 'Supabase', 'Clerk', 'Vitest'],
+    'LLMs': ['OpenAI', 'Claude', 'Groq Whisper', 'Daytona'],
 }
 
 # Shown as a GitHub tip after the project list.

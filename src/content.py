@@ -1,5 +1,5 @@
-"""Everything the README says, written as a model card. Facts come from rudhresh.com's
-content (app/_data in portfolio-site); keep them in step. Edit here, then run build.py."""
+"""Everything the README says. Facts come from rudhresh.com's content (app/_data in portfolio-site);
+keep them in step. Edit here, then run build.py."""
 
 URL = 'https://www.rudhresh.com'
 CASE = URL + '/work/'
@@ -10,40 +10,6 @@ TELEGRAM = 'https://t.me/rudybrrr'
 
 NAME = 'Rudhresh R.'
 ROLE = 'Full-Stack AI Engineer'
-
-# The site's intro statement, asked and answered. **Lit** phrases carry it; the closes swap.
-PROMPT = 'Who are you, in one line?'
-ANSWER = 'I build **full-stack AI products** for teams where **being wrong is expensive,** from **model → interface,** that'
-CLOSES = ['feel inevitable.', 'stay reliable.']
-
-DETAILS = [
-    ('Developed by', 'Agne Rudhresh Ravichandran (goes by Rudy), Singapore'),
-    ('Model type', 'Full-stack AI engineer: model, system, interface'),
-    ('Current checkpoint', f'Head of Software Engineering at [BuilderLab]({CASE}builderlab), leading a team of 9'),
-    ('Base model', 'Applied AI & Analytics, Singapore Polytechnic (SP Scholar)'),
-    ('Languages', 'Python, TypeScript, English'),
-    ('License', 'Open to internships in full-stack AI'),
-    ('Card', f'Case studies for everything below live at [rudhresh.com]({URL})'),
-]
-
-TRAINING_DATA = [
-    'Applied AI & Analytics at Singapore Polytechnic: 4.0 cGPA, six distinctions',
-    'SP AI Club: Head of Operations, 6+ workshops of 30 to 60 students',
-    'SP Outstanding Talent (SPOT): Leadership Development Coordinator, ExCo',
-    'Singapore Youth AI: INSPIRE Coordinator, sessions of 110+ students',
-    'Six hackathons in 2026, and counting',
-]
-
-# Checkpoints on the (illustrative) loss curve: (year, month, label, lane under the ridge).
-CHECKPOINTS = [
-    (2025, 6, 'Joins the SP AI Club committee', 0),
-    (2025, 10, 'F1 Singapore GP: keeps the gates scanning', 0),
-    (2026, 2, 'Starts Stride; Head of Ops, SP AI Club', 0),
-    (2026, 6, '5-day game jam: spike, then 1st', 2),
-    (2026, 7, 'Joins BuilderLab', 0),
-    (2026, 10, 'Head of Software Engineering, BuilderLab', 1),
-]
-NOW = (2026, 12)
 
 EVALUATION = [
     ('cGPA, Applied AI & Analytics', '**4.0**', 'SP Scholar, six distinctions'),
@@ -129,45 +95,23 @@ TASKS = [
           'Pay, flexibility, demand and job security, read together rather than ranked on salary.',
           GH + 'rudybrrr/career-and-labour-market-analysis'),
     ]),
-    ('Still training', 'Newer repos, not written up yet.', False, [
+    ('Newer repos', 'Not written up yet.', False, [
         t('staged', '', 'TypeScript, 2026',
           'Local-first, cost-aware workbench for auditing AI-generated code changes before commit.',
           GH + 'rudybrrr/staged', case=False),
     ]),
 ]
 
-# The three the site leads with (showcase in portfolio-site's projects.js): name, case, label, line, picture.
-SHOWCASE = [
-    ('GAN vs VAE', 'gan-vs-vae', 'Machine Learning', 'Two generative models, one controlled protocol.'),
-    ('ReStock', 'restock', 'Full-Stack AI', 'Restaurant purchasing where the model chooses what to check, never a number.'),
-    ('ReRoute', 'reroute', 'AI Systems', 'Delay recovery where the solver decides, not the model.'),
+# The machine, top to bottom: (slice, where it goes, what it says to someone who can't see it).
+MACHINE = [
+    ('hero', URL, 'Rudhresh, Full-Stack AI Engineer, for teams where being wrong is expensive. Chrome balls pile up on the name until the letters drop away.'),
+    ('reroute', CASE + 'reroute', 'ReRoute replans connections when a vessel runs late. A barrier blocks one track and the switch sends the balls down another.'),
+    ('restock', CASE + 'restock', 'ReStock changes the order only when it matters. A bucket ignores a trickle and tips under a real load.'),
+    ('breach', CASE + 'breach', 'Breach, a cyber-defence game with a traitor inside. A turning shield defends its core.'),
+    ('gan', CASE + 'gan-vs-vae', 'GAN vs VAE. A GAN I trained, imagining things that don’t exist: its real output, on a wall of 1,024 pins.'),
+    ('footer', URL, 'rudhresh.com'),
 ]
 
-TOOLBOX_LEAD = ['Models become systems.', 'Systems disappear in use.']
-TOOLBOX = {
-    'Model': ['Python', 'TensorFlow', 'Keras', 'Plotly', 'Dash', 'OR-Tools'],
-    'System': ['FastAPI', 'Pydantic', 'SQLModel', 'asyncio', 'WebSockets', 'Express', 'MySQL'],
-    'Product': ['Next.js', 'React', 'TypeScript', 'Supabase', 'Clerk', 'Vitest'],
-    'LLMs': ['OpenAI', 'Claude', 'Groq Whisper', 'Daytona'],
-}
-
-# Shown as a GitHub tip after the project list.
 MORE = ('**There’s more than what’s on GitHub.** Some of my work lives in private repos or never had one. '
         f'To know more about me, or see projects that aren’t here, head to [rudhresh.com]({URL}) '
         f'or email me at [{EMAIL}](mailto:{EMAIL}).')
-
-INTENDED = [
-    'Internships in full-stack AI, from the model to the interface.',
-    'Backend and systems work where the failure paths matter: money, access, safety.',
-    'Hackathon teams whose demo has to actually run on stage.',
-]
-OUT_OF_SCOPE = [
-    'Letting a language model make the final call on anything expensive. The model proposes; the system decides.',
-    'Claims without a baseline.',
-]
-LIMITATIONS = [
-    '“A man who has not hit his Claude limit by noon has wasted his morning.” (Aristotle, probably.) Usually hit before noon.',
-    'Latency rises on ride nights. Longest run so far: 101 km in 4:59:56.',
-    'Will ask what the baseline is. Then what the p90 is.',
-    'Trained mostly on Singapore data; generalises with context.',
-]

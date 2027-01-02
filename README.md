@@ -39,9 +39,13 @@
 
 ## Evaluation
 
-| <h3>4.0</h3> | <h3>Top 10%</h3> | <h3>1st</h3> | <h3>+4.12%</h3> | <h3>645</h3> |
-|:---|:---|:---|:---|:---|
-| cGPA, Applied AI & Analytics<br><sub>SP Scholar, six distinctions</sub> | Director’s Honour Roll<br><sub>School of Computing, AY2025/26</sub> | BuildingBloCS Game Jam 2026, CSIT category<br><sub>with [Breach](https://www.rudhresh.com/work/breach), a team of four</sub> | ReRoute allocator vs median greedy<br><sub>expected preserved connections; synthetic benchmark, 2,500 worlds</sub> | ReRoute tests passing<br><sub>541 backend, 104 frontend; they test the authority boundaries</sub> |
+| Benchmark | Result |
+|---|---|
+| cGPA, Applied AI & Analytics<br><sub>SP Scholar, six distinctions</sub> | **4.0** |
+| Director’s Honour Roll<br><sub>School of Computing, AY2025/26</sub> | **Top 10%** |
+| BuildingBloCS Game Jam 2026<br><sub>with [Breach](https://www.rudhresh.com/work/breach), a team of four</sub> | **1st**, CSIT category |
+| ReRoute allocator vs median greedy<br><sub>expected preserved connections; synthetic benchmark, 2,500 worlds</sub> | **+4.12%** |
+| ReRoute test suite<br><sub>541 backend, 104 frontend; they test the authority boundaries</sub> | **645** passing |
 
 ## Deployments
 

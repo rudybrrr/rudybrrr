@@ -58,37 +58,118 @@ Every project, grouped. Names open the case study; *code* opens the repo.
 
 Built against the clock, judged on stage.
 
-| [<img src="assets/projects/restock.webp" width="100%" alt="ReStock">](https://www.rudhresh.com/work/restock) | [<img src="assets/projects/reroute.webp" width="100%" alt="ReRoute">](https://www.rudhresh.com/work/reroute) |
-|:---|:---|
-| [**ReStock**](https://www.rudhresh.com/work/restock) &nbsp;[code](https://github.com/rudybrrr/restock-ai)<br>Keeps a restaurant’s purchasing plan valid as sales, stock and suppliers change. The model chooses what to check, never a number.<br><sub>NUS-ISS Show Me Your Agents, 2026</sub> | [**ReRoute**](https://www.rudhresh.com/work/reroute) &nbsp;[code](https://github.com/rudybrrr/psa-cs-ministryofmeat)<br>Recovers a transshipment plan after a late vessel, without letting the model pick the container.<br><sub>PSA Code Sprint 2.0, 2026</sub> |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| [<img src="assets/projects/breach.webp" width="100%" alt="Breach">](https://www.rudhresh.com/work/breach) | [<img src="assets/projects/remember.webp" width="100%" alt="Remember">](https://www.rudhresh.com/work/remember) |
-|:---|:---|
-| [**Breach**](https://www.rudhresh.com/work/breach) &nbsp;[code](https://github.com/Inferno1172/Pygame_P17)<br>A multiplayer cyber-defence lab where the server, not the players, decides what happened.<br><sub>BuildingBloCS 2026, 1st in CSIT</sub> | [**Remember**](https://www.rudhresh.com/work/remember) &nbsp;[code](https://github.com/pufferfish3e/daytona-hacakthon)<br>Brings a dormant GitHub app back to life in a sandbox, or refuses honestly when it can’t be made safe.<br><sub>Daytona HackSprint, 2026</sub> |
+[<img src="assets/projects/restock.webp" width="100%" alt="ReStock">](https://www.rudhresh.com/work/restock)
 
-| [<img src="assets/projects/orin.webp" width="100%" alt="Orin">](https://www.rudhresh.com/work/orin) | [<img src="assets/projects/orgis.webp" width="100%" alt="ORGIS">](https://www.rudhresh.com/work/orgis) |
-|:---|:---|
-| [**Orin**](https://www.rudhresh.com/work/orin) &nbsp;[code](https://github.com/pufferfish3e/pushtoprodjava)<br>One meeting in, four briefings out, each built for what that role has to act on.<br><sub>Push to Prod, 2026</sub> | [**ORGIS**](https://www.rudhresh.com/work/orgis) &nbsp;[code](https://github.com/rudybrrr/straight-up-hackathon-ybg)<br>Every chat app in one queue, sorted by what needs a reply first.<br><sub>strAIght up!, 2026</sub> |
+[**ReStock**](https://www.rudhresh.com/work/restock) &nbsp;[code](https://github.com/rudybrrr/restock-ai)<br>Keeps a restaurant’s purchasing plan valid as sales, stock and suppliers change. The model chooses what to check, never a number.<br><sub>NUS-ISS Show Me Your Agents, 2026</sub>
+
+</td>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/reroute.webp" width="100%" alt="ReRoute">](https://www.rudhresh.com/work/reroute)
+
+[**ReRoute**](https://www.rudhresh.com/work/reroute) &nbsp;[code](https://github.com/rudybrrr/psa-cs-ministryofmeat)<br>Recovers a transshipment plan after a late vessel, without letting the model pick the container.<br><sub>PSA Code Sprint 2.0, 2026</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/breach.webp" width="100%" alt="Breach">](https://www.rudhresh.com/work/breach)
+
+[**Breach**](https://www.rudhresh.com/work/breach) &nbsp;[code](https://github.com/Inferno1172/Pygame_P17)<br>A multiplayer cyber-defence lab where the server, not the players, decides what happened.<br><sub>BuildingBloCS 2026, 1st in CSIT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/remember.webp" width="100%" alt="Remember">](https://www.rudhresh.com/work/remember)
+
+[**Remember**](https://www.rudhresh.com/work/remember) &nbsp;[code](https://github.com/pufferfish3e/daytona-hacakthon)<br>Brings a dormant GitHub app back to life in a sandbox, or refuses honestly when it can’t be made safe.<br><sub>Daytona HackSprint, 2026</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/orin.webp" width="100%" alt="Orin">](https://www.rudhresh.com/work/orin)
+
+[**Orin**](https://www.rudhresh.com/work/orin) &nbsp;[code](https://github.com/pufferfish3e/pushtoprodjava)<br>One meeting in, four briefings out, each built for what that role has to act on.<br><sub>Push to Prod, 2026</sub>
+
+</td>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/orgis.webp" width="100%" alt="ORGIS">](https://www.rudhresh.com/work/orgis)
+
+[**ORGIS**](https://www.rudhresh.com/work/orgis) &nbsp;[code](https://github.com/rudybrrr/straight-up-hackathon-ybg)<br>Every chat app in one queue, sorted by what needs a reply first.<br><sub>strAIght up!, 2026</sub>
+
+</td>
+</tr>
+</table>
 
 ### Products
 
 Shipped end to end, auth to interface.
 
-| [<img src="assets/projects/stride.webp" width="100%" alt="Stride">](https://www.rudhresh.com/work/stride) | [<img src="assets/projects/cosmic-quest.webp" width="100%" alt="Cosmic Quest">](https://www.rudhresh.com/work/cosmic-quest) |
-|:---|:---|
-| [**Stride**](https://www.rudhresh.com/work/stride) &nbsp;[code](https://github.com/rudybrrr/stride)<br>One workspace where a task, the time planned for it and the session spent on it are the same record.<br><sub>Independent, 2026</sub> | [**Cosmic Quest**](https://www.rudhresh.com/work/cosmic-quest) &nbsp;[code](https://github.com/rudybrrr/cosmic-quest)<br>A wellness game whose backend remembers every step you took to reach the next planet.<br><sub>Backend engineering, 2026</sub> |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/stride.webp" width="100%" alt="Stride">](https://www.rudhresh.com/work/stride)
+
+[**Stride**](https://www.rudhresh.com/work/stride) &nbsp;[code](https://github.com/rudybrrr/stride)<br>One workspace where a task, the time planned for it and the session spent on it are the same record.<br><sub>Independent, 2026</sub>
+
+</td>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/cosmic-quest.webp" width="100%" alt="Cosmic Quest">](https://www.rudhresh.com/work/cosmic-quest)
+
+[**Cosmic Quest**](https://www.rudhresh.com/work/cosmic-quest) &nbsp;[code](https://github.com/rudybrrr/cosmic-quest)<br>A wellness game whose backend remembers every step you took to reach the next planet.<br><sub>Backend engineering, 2026</sub>
+
+</td>
+</tr>
+</table>
 
 ### Machine learning
 
 Controlled experiments before claims.
 
-| [<img src="assets/projects/gan-vs-vae.webp" width="100%" alt="GAN vs VAE">](https://www.rudhresh.com/work/gan-vs-vae) | [<img src="assets/projects/kuzushiji.webp" width="100%" alt="Kuzushiji OCR">](https://www.rudhresh.com/work/kuzushiji-ocr-cnn-vs-crnn) |
-|:---|:---|
-| [**GAN vs VAE**](https://www.rudhresh.com/work/gan-vs-vae) &nbsp;[code](https://github.com/rudybrrr/cifar10-gan-vs-vae)<br>Two generative models judged by one protocol that was locked before either could win.<br><sub>CIFAR-10, two-person, 2026</sub> | [**Kuzushiji OCR**](https://www.rudhresh.com/work/kuzushiji-ocr-cnn-vs-crnn) &nbsp;[code](https://github.com/rudybrrr/kuzushiji-ocr-cnn-vs-crnn)<br>Does a recurrent layer help read cursive Japanese, and does the help grow with length?<br><sub>CNN vs CRNN, 2026</sub> |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| [<img src="assets/projects/loan-desk.webp" width="100%" alt="Loan Desk Assistant">](https://www.rudhresh.com/work/loan-desk-llm-assistant) | [<img src="assets/projects/tiny-transformer.webp" width="100%" alt="Tiny Transformer">](https://www.rudhresh.com/work/tiny-transformer-causal-attention) |
-|:---|:---|
-| [**Loan Desk Assistant**](https://www.rudhresh.com/work/loan-desk-llm-assistant) &nbsp;[code](https://github.com/rudybrrr/loan-desk-llm-assistant)<br>An LLM assistant for an equipment loan desk, and three prompts judged by rules frozen before any of them ran.<br><sub>OpenAI API, 2026</sub> | [**Tiny Transformer**](https://www.rudhresh.com/work/tiny-transformer-causal-attention) &nbsp;[code](https://github.com/rudybrrr/tiny-transformer-causal-attention)<br>A tiny character-level transformer, built, proven causal, broken on purpose and put through a pre-registered experiment.<br><sub>PyTorch, 2026</sub> |
+[<img src="assets/projects/gan-vs-vae.webp" width="100%" alt="GAN vs VAE">](https://www.rudhresh.com/work/gan-vs-vae)
+
+[**GAN vs VAE**](https://www.rudhresh.com/work/gan-vs-vae) &nbsp;[code](https://github.com/rudybrrr/cifar10-gan-vs-vae)<br>Two generative models judged by one protocol that was locked before either could win.<br><sub>CIFAR-10, two-person, 2026</sub>
+
+</td>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/kuzushiji.webp" width="100%" alt="Kuzushiji OCR">](https://www.rudhresh.com/work/kuzushiji-ocr-cnn-vs-crnn)
+
+[**Kuzushiji OCR**](https://www.rudhresh.com/work/kuzushiji-ocr-cnn-vs-crnn) &nbsp;[code](https://github.com/rudybrrr/kuzushiji-ocr-cnn-vs-crnn)<br>Does a recurrent layer help read cursive Japanese, and does the help grow with length?<br><sub>CNN vs CRNN, 2026</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/loan-desk.webp" width="100%" alt="Loan Desk Assistant">](https://www.rudhresh.com/work/loan-desk-llm-assistant)
+
+[**Loan Desk Assistant**](https://www.rudhresh.com/work/loan-desk-llm-assistant) &nbsp;[code](https://github.com/rudybrrr/loan-desk-llm-assistant)<br>An LLM assistant for an equipment loan desk, and three prompts judged by rules frozen before any of them ran.<br><sub>OpenAI API, 2026</sub>
+
+</td>
+<td width="50%" valign="top">
+
+[<img src="assets/projects/tiny-transformer.webp" width="100%" alt="Tiny Transformer">](https://www.rudhresh.com/work/tiny-transformer-causal-attention)
+
+[**Tiny Transformer**](https://www.rudhresh.com/work/tiny-transformer-causal-attention) &nbsp;[code](https://github.com/rudybrrr/tiny-transformer-causal-attention)<br>A tiny character-level transformer, built, proven causal, broken on purpose and put through a pre-registered experiment.<br><sub>PyTorch, 2026</sub>
+
+</td>
+</tr>
+</table>
 
 | Project | What it does |
 |---|---|
@@ -119,7 +200,7 @@ Newer repos, not written up yet.
 
 ## Toolbox
 
-| | |
+| Layer | Tools |
 |---|---|
 | **Model** | Python, TensorFlow, Keras, Plotly, Dash, OR-Tools |
 | **System** | FastAPI, Pydantic, SQLModel, asyncio, WebSockets, Express, MySQL |

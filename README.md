@@ -46,10 +46,11 @@
 Every project, grouped. Names open the case study; *code* opens the repo.
 
 <details open>
-<summary><b>Hackathons</b> &nbsp;5 &nbsp;<i>Built against the clock, judged on stage.</i></summary>
+<summary><b>Hackathons</b> &nbsp;6 &nbsp;<i>Built against the clock, judged on stage.</i></summary>
 
 | Task | What it does |
 |---|---|
+| [**ReStock**](https://www.rudhresh.com/work/restock)<br><sub>[code](https://github.com/rudybrrr/restock-ai)</sub> | Keeps a restaurant’s purchasing plan valid as sales, stock and suppliers change. The model chooses what to check, never a number.<br><sub>NUS-ISS Show Me Your Agents, 2026</sub> |
 | [**ReRoute**](https://www.rudhresh.com/work/reroute)<br><sub>[code](https://github.com/rudybrrr/psa-cs-ministryofmeat)</sub> | Recovers a transshipment plan after a late vessel, without letting the model pick the container.<br><sub>PSA Code Sprint 2.0, 2026</sub> |
 | [**Breach**](https://www.rudhresh.com/work/breach)<br><sub>[code](https://github.com/Inferno1172/Pygame_P17)</sub> | A multiplayer cyber-defence lab where the server, not the players, decides what happened.<br><sub>BuildingBloCS 2026, 1st in CSIT</sub> |
 | [**Remember**](https://www.rudhresh.com/work/remember)<br><sub>[code](https://github.com/pufferfish3e/daytona-hacakthon)</sub> | Brings a dormant GitHub app back to life in a sandbox, or refuses honestly when it can’t be made safe.<br><sub>Daytona HackSprint, 2026</sub> |
@@ -69,10 +70,12 @@ Every project, grouped. Names open the case study; *code* opens the repo.
 </details>
 
 <details>
-<summary><b>Machine learning</b> &nbsp;6 &nbsp;<i>Controlled experiments before claims.</i></summary>
+<summary><b>Machine learning</b> &nbsp;8 &nbsp;<i>Controlled experiments before claims.</i></summary>
 
 | Task | What it does |
 |---|---|
+| [**Tiny Transformer**](https://www.rudhresh.com/work/tiny-transformer-causal-attention)<br><sub>[code](https://github.com/rudybrrr/tiny-transformer-causal-attention)</sub> | A tiny character-level transformer, built, proven causal, broken on purpose and put through a pre-registered experiment.<br><sub>PyTorch, 2026</sub> |
+| [**Loan Desk Assistant**](https://www.rudhresh.com/work/loan-desk-llm-assistant)<br><sub>[code](https://github.com/rudybrrr/loan-desk-llm-assistant)</sub> | An LLM assistant for an equipment loan desk, and three prompts judged by rules frozen before any of them ran.<br><sub>OpenAI API, 2026</sub> |
 | [**GAN vs VAE**](https://www.rudhresh.com/work/gan-vs-vae)<br><sub>[code](https://github.com/rudybrrr/cifar10-gan-vs-vae)</sub> | Two generative models judged by one protocol that was locked before either could win.<br><sub>CIFAR-10, two-person, 2026</sub> |
 | [**Kuzushiji OCR**](https://www.rudhresh.com/work/kuzushiji-ocr-cnn-vs-crnn)<br><sub>[code](https://github.com/rudybrrr/kuzushiji-ocr-cnn-vs-crnn)</sub> | Does a recurrent layer help read cursive Japanese, and does the help grow with length?<br><sub>CNN vs CRNN, 2026</sub> |
 | [**Pendulum DQN**](https://www.rudhresh.com/work/pendulum-dqn-gravity-control)<br><sub>[code](https://github.com/rudybrrr/pendulum-dqn-gravity-control)</sub> | Can one frozen DQN recipe balance a pendulum when gravity changes?<br><sub>Reinforcement learning, 2026</sub> |
@@ -93,20 +96,16 @@ Every project, grouped. Names open the case study; *code* opens the repo.
 </details>
 
 <details>
-<summary><b>Still training</b> &nbsp;5 &nbsp;<i>Newer repos, not written up yet.</i></summary>
+<summary><b>Still training</b> &nbsp;1 &nbsp;<i>Newer repos, not written up yet.</i></summary>
 
 | Task | What it does |
 |---|---|
-| [**restock-ai**](https://github.com/rudybrrr/restock-ai) | Adaptive restaurant inventory and procurement agent.<br><sub>Python, 2026</sub> |
 | [**staged**](https://github.com/rudybrrr/staged) | Local-first, cost-aware workbench for auditing AI-generated code changes before commit.<br><sub>TypeScript, 2026</sub> |
-| [**spec-ingest-verify**](https://github.com/rudybrrr/spec-ingest-verify) | Specification ingestion and verification.<br><sub>Python, 2026</sub> |
-| [**tiny-transformer-causal-attention**](https://github.com/rudybrrr/tiny-transformer-causal-attention) | A character-level transformer built, tested and taken apart, with a pre-registered feed-forward experiment.<br><sub>PyTorch, 2026</sub> |
-| [**loan-desk-llm-assistant**](https://github.com/rudybrrr/loan-desk-llm-assistant) | A prompt-based loan desk assistant with a frozen, pre-registered evaluation of three prompts.<br><sub>OpenAI API, 2026</sub> |
 
 </details>
 
 > [!TIP]
-> **There’s more than what’s on GitHub.** Some of my work lives in private repos or never had one. To know more about me, or see projects that aren’t here, head to [rudhresh.com](https://www.rudhresh.com) or email me at [rudy.rudhresh@gmail.com](mailto:rudy.rudhresh@gmail.com).
+> **There’s more than what’s on GitHub.** Some of my work lives in private repos or never had one. To know more about me, or see projects that aren’t here, head to [rudhresh.com](https://www.rudhresh.com) or email me at [rudy@rudhresh.com](mailto:rudy@rudhresh.com).
 
 ## Toolbox
 
@@ -136,10 +135,10 @@ Every project, grouped. Names open the case study; *code* opens the repo.
 from rudy import Rudy
 
 rudy = Rudy.from_pretrained("rudybrrr/rudy")
-rudy.contact(email="rudy.rudhresh@gmail.com")  # also LinkedIn, Telegram
+rudy.contact(email="rudy@rudhresh.com")  # also LinkedIn, Telegram
 ```
 
-[Email](mailto:rudy.rudhresh@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rudhresh-r/) &nbsp;·&nbsp; [Telegram](https://t.me/rudybrrr) &nbsp;·&nbsp; [rudhresh.com](https://www.rudhresh.com)
+[Email](mailto:rudy@rudhresh.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rudhresh-r/) &nbsp;·&nbsp; [Telegram](https://t.me/rudybrrr) &nbsp;·&nbsp; [rudhresh.com](https://www.rudhresh.com)
 
 ## Citation
 

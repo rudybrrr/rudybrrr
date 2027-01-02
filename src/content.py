@@ -4,7 +4,7 @@ content (app/_data in portfolio-site); keep them in step. Edit here, then run bu
 URL = 'https://www.rudhresh.com'
 CASE = URL + '/work/'
 GH = 'https://github.com/'
-EMAIL = 'rudy.rudhresh@gmail.com'
+EMAIL = 'rudy@rudhresh.com'
 LINKEDIN = 'https://www.linkedin.com/in/rudhresh-r/'
 TELEGRAM = 'https://t.me/rudybrrr'
 
@@ -66,6 +66,9 @@ def t(name, slug, setting, claim, repo=None, case=True):
 
 TASKS = [
     ('Hackathons', 'Built against the clock, judged on stage.', True, [
+        t('ReStock', 'restock', 'NUS-ISS Show Me Your Agents, 2026',
+          'Keeps a restaurant’s purchasing plan valid as sales, stock and suppliers change. The model chooses what to check, never a number.',
+          GH + 'rudybrrr/restock-ai'),
         t('ReRoute', 'reroute', 'PSA Code Sprint 2.0, 2026',
           'Recovers a transshipment plan after a late vessel, without letting the model pick the container.',
           GH + 'rudybrrr/psa-cs-ministryofmeat'),
@@ -91,6 +94,12 @@ TASKS = [
           GH + 'rudybrrr/cosmic-quest'),
     ]),
     ('Machine learning', 'Controlled experiments before claims.', False, [
+        t('Tiny Transformer', 'tiny-transformer-causal-attention', 'PyTorch, 2026',
+          'A tiny character-level transformer, built, proven causal, broken on purpose and put through a pre-registered experiment.',
+          GH + 'rudybrrr/tiny-transformer-causal-attention'),
+        t('Loan Desk Assistant', 'loan-desk-llm-assistant', 'OpenAI API, 2026',
+          'An LLM assistant for an equipment loan desk, and three prompts judged by rules frozen before any of them ran.',
+          GH + 'rudybrrr/loan-desk-llm-assistant'),
         t('GAN vs VAE', 'gan-vs-vae', 'CIFAR-10, two-person, 2026',
           'Two generative models judged by one protocol that was locked before either could win.',
           GH + 'rudybrrr/cifar10-gan-vs-vae'),
@@ -119,19 +128,9 @@ TASKS = [
           GH + 'rudybrrr/career-and-labour-market-analysis'),
     ]),
     ('Still training', 'Newer repos, not written up yet.', False, [
-        t('restock-ai', '', 'Python, 2026', 'Adaptive restaurant inventory and procurement agent.',
-          GH + 'rudybrrr/restock-ai', case=False),
         t('staged', '', 'TypeScript, 2026',
           'Local-first, cost-aware workbench for auditing AI-generated code changes before commit.',
           GH + 'rudybrrr/staged', case=False),
-        t('spec-ingest-verify', '', 'Python, 2026', 'Specification ingestion and verification.',
-          GH + 'rudybrrr/spec-ingest-verify', case=False),
-        t('tiny-transformer-causal-attention', '', 'PyTorch, 2026',
-          'A character-level transformer built, tested and taken apart, with a pre-registered feed-forward experiment.',
-          GH + 'rudybrrr/tiny-transformer-causal-attention', case=False),
-        t('loan-desk-llm-assistant', '', 'OpenAI API, 2026',
-          'A prompt-based loan desk assistant with a frozen, pre-registered evaluation of three prompts.',
-          GH + 'rudybrrr/loan-desk-llm-assistant', case=False),
     ]),
 ]
 

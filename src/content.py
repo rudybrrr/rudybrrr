@@ -30,7 +30,7 @@ TRAINING_DATA = [
     'SP AI Club: Head of Operations, 6+ workshops of 30 to 60 students',
     'SP Outstanding Talent (SPOT): Leadership Development Coordinator, ExCo',
     'Singapore Youth AI: INSPIRE Coordinator, sessions of 110+ students',
-    'Five hackathons in 2026, and counting',
+    'Six hackathons in 2026, and counting',
 ]
 
 # Checkpoints on the (illustrative) loss curve: (year, month, label, label row).
